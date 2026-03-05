@@ -1,0 +1,21 @@
+{
+  "project": {
+    "name": "my-trading-project",
+    "mode": "paper"
+  },
+  "connection": {
+    "broker": "PUT_BROKER_NAME",
+    "api_key": "PUT_YOUR_KEY",
+    "api_secret": "PUT_YOUR_SECRET"
+  },
+  "risk": {
+    "position_risk_pct": 0.02,
+    "daily_loss_limit_pct": -0.03,
+    "max_drawdown_limit_pct": -0.08
+  },
+  "execution": {
+    "prefer_limit": true,
+    "max_spread_pct": 0.2,
+    "max_slippage_pct": 0.15
+  }
+}
